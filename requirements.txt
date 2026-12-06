@@ -1,0 +1,4 @@
+python-telegram-bot
+flask
+qrcode[pil]
+requests
